@@ -48,10 +48,10 @@
 <a id="project-portals"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/account-panels/04-portals-mobile-still.svg">
-  <source media="(max-width: 600px)" srcset="assets/account-panels/04-portals-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/account-panels/04-portals-still.svg">
-  <img src="assets/account-panels/04-portals.svg" width="1280" alt="Public project portals: repository scraping, an expense-sharing dashboard, and a community-platform fork.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/account-panels/04-project-portals-mobile-still.svg">
+  <source media="(max-width: 600px)" srcset="assets/account-panels/04-project-portals-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/account-panels/04-project-portals-still.svg">
+  <img src="assets/account-panels/04-project-portals.svg" width="1280" alt="Public project portals: repository scraping, an expense-sharing dashboard, and a community-platform fork.">
 </picture>
 
 <a href="https://github.com/Amanpal9/github-webscraping-projeect">
