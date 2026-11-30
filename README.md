@@ -5,7 +5,27 @@
   <img src="assets/account-panels/01-sanctum.svg" width="1280" alt="Amanpal9. The Developer Sanctum. C++ developer, data explorer, and problem solver. Supplied Doctor Strange artwork with rotating spell circles and moving sparks.">
 </picture>
 
-<p align="center"><a href="#the-builder">The builder</a> · <a href="#the-spellbook">The spellbook</a> · <a href="#project-portals">Project portals</a> · <a href="#public-work">Public work</a> · <a href="#open-a-portal">Connect</a></p>
+<p align="center"><a href="#merged-contributions">Merged contributions</a> · <a href="#the-builder">The builder</a> · <a href="#the-spellbook">The spellbook</a> · <a href="#project-portals">Project portals</a> · <a href="#public-work">Public work</a> · <a href="#open-a-portal">Connect</a></p>
+
+## Merged contributions
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/account-panels/merged-contributions-mobile-still.svg">
+  <source media="(max-width: 600px)" srcset="assets/account-panels/merged-contributions-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/account-panels/merged-contributions-still.svg">
+  <img src="assets/account-panels/merged-contributions.svg" width="1280" alt="The contribution ledger. Six merged pull requests, featuring OpenCV and CLI11.">
+</picture>
+
+| Pull request | Contribution |
+| --- | --- |
+| [opencv/opencv #31224](https://github.com/opencv/opencv/pull/31224) | Fixed off-by-one coordinates in the remap tutorial’s horizontal and vertical image flips. |
+| [CLIUtils/CLI11 #1504](https://github.com/CLIUtils/CLI11/pull/1504) | Updated complex-number validation to reject empty input. |
+| [vncwr/TrimFlow #8](https://github.com/vncwr/TrimFlow/pull/8) | Added scenario tests for Firefox, Discord, WebView2, and Slack subprocesses. |
+| [biojppm/c4core #185](https://github.com/biojppm/c4core/pull/185) | Fixed parsing of letter digits in hexadecimal floating-point values. |
+| [IOHprofiler/IOHexperimenter #242](https://github.com/IOHprofiler/IOHexperimenter/pull/242) | Fixed compiler warnings caused by type conversions. |
+| [ishu7w/focusflow #1](https://github.com/ishu7w/focusflow/pull/1) | Repaired README links and corrected the project structure in the documentation. |
+
+<p align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAmanpal9">View merged pull requests</a></p>
 
 <a id="the-builder"></a>
 
@@ -71,8 +91,6 @@
   <img src="assets/account-panels/06-public-work.svg" width="1280" alt="Public work: explore Amanpal9 notebooks, web tools, and community-platform fork. 6 merged pull requests as of November 2026. A glowing animated magic shield with rotating rings and sparks.">
 </picture>
 </a>
-
-<p align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAmanpal9">View merged pull requests</a></p>
 
 <picture>
   <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/account-panels/06-practice-mobile-still.svg">
