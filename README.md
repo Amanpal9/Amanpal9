@@ -68,9 +68,11 @@
   <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/account-panels/06-public-work-mobile-still.svg">
   <source media="(max-width: 600px)" srcset="assets/account-panels/06-public-work-mobile.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/account-panels/06-public-work-still.svg">
-  <img src="assets/account-panels/06-public-work.svg" width="1280" alt="Public work: explore Amanpal9 notebooks, web tools, and community-platform fork. A glowing animated magic shield with rotating rings and sparks.">
+  <img src="assets/account-panels/06-public-work.svg" width="1280" alt="Public work: explore Amanpal9 notebooks, web tools, and community-platform fork. 6 merged pull requests as of November 2026. A glowing animated magic shield with rotating rings and sparks.">
 </picture>
 </a>
+
+<p align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAmanpal9">View merged pull requests</a></p>
 
 <picture>
   <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/account-panels/06-practice-mobile-still.svg">
@@ -91,6 +93,6 @@
 </a>
 
 <details>
-<summary>Read the profile as text</summary><h2>Amanpal9 / The Developer Sanctum</h2><p>I enjoy C++, algorithms, data exploration, and building practical tools.</p><p>Skills and interests carried forward from my existing profile: C++, DSA, Python, SQL/MySQL, Pandas, NumPy, Matplotlib, Seaborn, Tableau, web scraping, and Git/GitHub. Public project code also includes JavaScript, PHP, Node.js, Express, EJS, MongoDB, and Socket.IO.</p><h3>Public projects</h3><ul><li><a href="https://github.com/Amanpal9/github-webscraping-projeect">GitHub Repository Scraper</a> — A Python notebook for collecting GitHub topic pages, parsing repository information, and exporting CSV files.</li><li><a href="https://github.com/Amanpal9/Ai-us-stocks-analysis">Expense Sharing Dashboard</a> — An expense-sharing interface with a PHP API and SQL schema. Repository name: Ai-us-stocks-analysis.</li><li><a href="https://github.com/Amanpal9/Community-X">Community-X</a> — A fork of HarshitPatel-01/Community-X for a student network. Node.js, Express, MongoDB, EJS, and Socket.IO.</li></ul><p>Community-X is a fork of <a href="https://github.com/HarshitPatel-01/Community-X">HarshitPatel-01/Community-X</a>. Its inclusion describes a repository I explore; it does not claim original authorship of the upstream platform.</p></details>
+<summary>Read the profile as text</summary><h2>Amanpal9 / The Developer Sanctum</h2><p>I enjoy C++, algorithms, data exploration, and building practical tools.</p><p>Skills and interests carried forward from my existing profile: C++, DSA, Python, SQL/MySQL, Pandas, NumPy, Matplotlib, Seaborn, Tableau, web scraping, and Git/GitHub. Public project code also includes JavaScript, PHP, Node.js, Express, EJS, MongoDB, and Socket.IO.</p><h3>Public work</h3><p>6 merged pull requests as of November 2026. <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAmanpal9">View merged pull requests</a>.</p><h3>Public projects</h3><ul><li><a href="https://github.com/Amanpal9/github-webscraping-projeect">GitHub Repository Scraper</a> — A Python notebook for collecting GitHub topic pages, parsing repository information, and exporting CSV files.</li><li><a href="https://github.com/Amanpal9/Ai-us-stocks-analysis">Expense Sharing Dashboard</a> — An expense-sharing interface with a PHP API and SQL schema. Repository name: Ai-us-stocks-analysis.</li><li><a href="https://github.com/Amanpal9/Community-X">Community-X</a> — A fork of HarshitPatel-01/Community-X for a student network. Node.js, Express, MongoDB, EJS, and Socket.IO.</li></ul><p>Community-X is a fork of <a href="https://github.com/HarshitPatel-01/Community-X">HarshitPatel-01/Community-X</a>. Its inclusion describes a repository I explore; it does not claim original authorship of the upstream platform.</p></details>
 
 <p align="center"><sub>Doctor Strange inspired · User-supplied artwork · Independent personal profile · <a href="ASSET-CREDITS.md">Artwork and source notes</a></sub></p>
